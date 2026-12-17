@@ -4,7 +4,7 @@ Proyecto académico desarrollado para el curso **1ASI0784 - HCI for UX Design** 
 
 ## Enlaces del Proyecto
 
-- **Repositorio GitHub:** https://github.com/yazidmathias23092007-spec/haptigo-web
+- **Repositorio GitHub:** https://github.com/yazid-espinoza/haptigo-web
 - **Demo Web Desplegada (GitHub Pages):** https://yazid-espinoza.github.io/haptigo-web/
 - **Prototipo UI/UX en Figma (Aplicación Móvil):** [Ver prototipo móvil en Figma](https://www.figma.com/design/1wfaWUTEZuxJ8Ag9qKA15E/HaptiGo-Prototipo-Aplicacion-Movil)
 - **Diseño UI/UX en Figma (Web Responsive):** [Ver diseño web en Figma](https://www.figma.com/design/Y9TpHj7chlanDMYZFUJVIO/HaptiGo-Diseno-Web-Responsive)
